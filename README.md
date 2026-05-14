@@ -38,4 +38,4 @@ Node.js, Express.js, MySQL
 ---
 
 ## Testing
-Import the `postman_collection.json` file into Postman to easily test these endpoints.
+Import the `postman_collection.json` file into Postman to easily test these endpoints."# school-management-api" 
